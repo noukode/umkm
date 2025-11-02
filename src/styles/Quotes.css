@@ -1,0 +1,56 @@
+.quotes-section {
+  padding: 96px 0;
+  background: var(--secondary-olive);
+}
+
+.quotes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 40px;
+}
+
+.quote-card {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  border: 1px solid var(--border-medium);
+  background: rgba(26, 28, 27, 0.3);
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.quote-card:hover {
+  transform: translateY(-4px);
+  background: rgba(26, 28, 27, 0.5);
+}
+
+.quote-icon {
+  color: var(--brand-primary);
+  opacity: 0.5;
+}
+
+.quote-text {
+  font-style: italic;
+  color: var(--neutral-light);
+  line-height: 1.6;
+}
+
+.quote-author {
+  color: var(--text-secondary);
+  font-style: normal;
+}
+
+@media (max-width: 767px) {
+  .quotes-section {
+    padding: 60px 0;
+  }
+  
+  .quotes-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  
+  .quote-card {
+    padding: 32px 24px;
+  }
+}
